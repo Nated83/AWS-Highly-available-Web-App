@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 880" width="1280" height="880" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="1" stop-color="#1e1050"/>
+    </linearGradient>
+    <linearGradient id="pub" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#059669" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="priv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#1d4ed8" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="alb" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ec4899"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="nat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#ef4444"/>
+    </linearGradient>
+    <linearGradient id="ec2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fb923c"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="igw" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="ssm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="iam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#facc15"/>
+      <stop offset="1" stop-color="#eab308"/>
+    </linearGradient>
+    <linearGradient id="tg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f472b6"/>
+      <stop offset="1" stop-color="#db2777"/>
+    </linearGradient>
+    <linearGradient id="user" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+    <marker id="aBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="aOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/>
+    </marker>
+    <marker id="aPurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c084fc"/>
+    </marker>
+    <marker id="aPink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#f472b6"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="880" fill="url(#bg)"/>
+
+  <!-- Title -->
+  <text x="640" y="44" text-anchor="middle" font-size="26" font-weight="800" fill="#ffffff">Highly Available Web App on AWS</text>
+  <text x="640" y="70" text-anchor="middle" font-size="14" fill="#a5b4fc">Project 1 · ALB + Auto Scaling across two Availability Zones · private web tier</text>
+
+  <!-- AWS Region -->
+  <rect x="220" y="92" width="1035" height="712" rx="18" fill="none" stroke="#ff9900" stroke-width="2" stroke-dasharray="10 6"/>
+  <rect x="236" y="80" width="196" height="26" rx="13" fill="#ff9900"/>
+  <text x="334" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">AWS Cloud · us-east-1</text>
+
+  <!-- VPC -->
+  <rect x="262" y="140" width="762" height="645" rx="16" fill="#22d3ee" fill-opacity="0.05" stroke="#22d3ee" stroke-width="2"/>
+  <rect x="280" y="128" width="210" height="26" rx="13" fill="#0e7490"/>
+  <text x="385" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#ecfeff">my-vpc · 10.0.0.0/16</text>
+
+  <!-- AZ columns -->
+  <rect x="320" y="175" width="335" height="595" rx="14" fill="none" stroke="#94a3b8" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="487" y="196" text-anchor="middle" font-size="13" font-weight="700" fill="#cbd5e1">Availability Zone · us-east-1a</text>
+  <rect x="672" y="175" width="335" height="595" rx="14" fill="none" stroke="#94a3b8" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="839" y="196" text-anchor="middle" font-size="13" font-weight="700" fill="#cbd5e1">Availability Zone · us-east-1b</text>
+
+  <!-- Public subnets -->
+  <rect x="335" y="210" width="305" height="215" rx="12" fill="url(#pub)" stroke="#34d399" stroke-width="1.5"/>
+  <text x="350" y="232" font-size="13" font-weight="700" fill="#6ee7b7">Pub1 · public subnet</text>
+  <rect x="687" y="210" width="305" height="215" rx="12" fill="url(#pub)" stroke="#34d399" stroke-width="1.5"/>
+  <text x="702" y="232" font-size="13" font-weight="700" fill="#6ee7b7">Pub2 · public subnet</text>
+  <text x="977" y="232" text-anchor="end" font-size="11" fill="#a7f3d0">route: myroutes → IGW</text>
+
+  <!-- Private subnets -->
+  <rect x="335" y="445" width="305" height="310" rx="12" fill="url(#priv)" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="350" y="743" font-size="13" font-weight="700" fill="#93c5fd">Priv1 · private · 10.0.128.0/20</text>
+  <rect x="687" y="445" width="305" height="310" rx="12" fill="url(#priv)" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="702" y="743" font-size="13" font-weight="700" fill="#93c5fd">Priv2 · private · 10.0.144.0/20</text>
+  <text x="702" y="485" font-size="11" fill="#bfdbfe">route: privroutes → NAT</text>
+
+  <!-- ALB -->
+  <rect x="375" y="255" width="580" height="62" rx="14" fill="url(#alb)" filter="url(#shadow)"/>
+  <text x="665" y="282" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">Application Load Balancer</text>
+  <text x="665" y="303" text-anchor="middle" font-size="12" fill="#fce7f3">internet-facing · alb-sg · HTTP :80 from 0.0.0.0/0</text>
+
+  <!-- NAT Gateway -->
+  <rect x="495" y="345" width="130" height="62" rx="12" fill="url(#nat)" filter="url(#shadow)"/>
+  <text x="560" y="372" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">NAT Gateway</text>
+  <text x="560" y="391" text-anchor="middle" font-size="11" fill="#fff7ed">zonal · Elastic IP</text>
+
+  <!-- Auto Scaling group -->
+  <rect x="360" y="510" width="610" height="200" rx="14" fill="#f97316" fill-opacity="0.06" stroke="#fdba74" stroke-width="2" stroke-dasharray="8 5"/>
+  <rect x="540" y="498" width="250" height="24" rx="12" fill="#c2410c"/>
+  <text x="665" y="515" text-anchor="middle" font-size="12" font-weight="700" fill="#ffedd5">Auto Scaling group · min 2 · max 4</text>
+
+  <!-- EC2 instances -->
+  <rect x="400" y="555" width="180" height="115" rx="14" fill="url(#ec2)" filter="url(#shadow)"/>
+  <text x="490" y="590" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">EC2 · web</text>
+  <text x="490" y="611" text-anchor="middle" font-size="12" fill="#fff7ed">t3.micro · Apache</text>
+  <text x="490" y="630" text-anchor="middle" font-size="12" fill="#fff7ed">web-sg</text>
+  <text x="490" y="652" text-anchor="middle" font-size="11" fill="#ffedd5">no public IP</text>
+
+  <rect x="752" y="555" width="180" height="115" rx="14" fill="url(#ec2)" filter="url(#shadow)"/>
+  <text x="842" y="590" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">EC2 · web</text>
+  <text x="842" y="611" text-anchor="middle" font-size="12" fill="#fff7ed">t3.micro · Apache</text>
+  <text x="842" y="630" text-anchor="middle" font-size="12" fill="#fff7ed">web-sg</text>
+  <text x="842" y="652" text-anchor="middle" font-size="11" fill="#ffedd5">no public IP</text>
+
+  <!-- Internet Gateway (on VPC edge) -->
+  <rect x="232" y="408" width="62" height="62" rx="31" fill="url(#igw)" filter="url(#glow)"/>
+  <text x="263" y="444" text-anchor="middle" font-size="13" font-weight="800" fill="#082f49">IGW</text>
+  <rect x="237" y="480" width="52" height="18" rx="9" fill="#0b1026"/><text x="263" y="493" text-anchor="middle" font-size="11" fill="#67e8f9">my-igw</text>
+
+  <!-- Users -->
+  <circle cx="110" cy="439" r="46" fill="url(#user)" filter="url(#glow)"/>
+  <circle cx="110" cy="424" r="13" fill="#ffffff"/>
+  <path d="M84,462 a26,20 0 0,1 52,0 z" fill="#ffffff"/>
+  <text x="110" y="510" text-anchor="middle" font-size="14" font-weight="700" fill="#e0f2fe">Users</text>
+  <text x="110" y="528" text-anchor="middle" font-size="11" fill="#93c5fd">Internet</text>
+
+  <!-- Right column services -->
+  <rect x="1045" y="250" width="190" height="78" rx="14" fill="url(#tg)" filter="url(#shadow)"/>
+  <text x="1140" y="279" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">Target group</text>
+  <text x="1140" y="298" text-anchor="middle" font-size="12" fill="#fdf2f8">web-tg · HTTP :80</text>
+  <text x="1140" y="315" text-anchor="middle" font-size="11" fill="#fce7f3">health check  /  every 30s</text>
+
+  <rect x="1045" y="540" width="190" height="78" rx="14" fill="url(#ssm)" filter="url(#shadow)"/>
+  <text x="1140" y="569" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">Systems Manager</text>
+  <text x="1140" y="588" text-anchor="middle" font-size="12" fill="#f3e8ff">Session Manager</text>
+  <text x="1140" y="605" text-anchor="middle" font-size="11" fill="#e9d5ff">no SSH · no open ports</text>
+
+  <rect x="1045" y="650" width="190" height="70" rx="14" fill="url(#iam)" filter="url(#shadow)"/>
+  <text x="1140" y="677" text-anchor="middle" font-size="15" font-weight="800" fill="#1c1917">IAM role</text>
+  <text x="1140" y="696" text-anchor="middle" font-size="11" fill="#292524">trusts ec2.amazonaws.com</text>
+  <text x="1140" y="711" text-anchor="middle" font-size="11" fill="#292524">AmazonSSMManagedInstanceCore</text>
+
+  <!-- ===== Arrows ===== -->
+  <!-- Inbound: Users -> IGW -->
+  <path d="M158,439 L228,439" stroke="#38bdf8" stroke-width="3" fill="none" marker-end="url(#aBlue)"/>
+  <!-- Inbound: IGW -> ALB -->
+  <path d="M296,430 L345,430 L345,286 L371,286" stroke="#38bdf8" stroke-width="3" fill="none" marker-end="url(#aBlue)"/>
+  <!-- Inbound: ALB -> EC2 a -->
+  <path d="M440,319 L440,551" stroke="#38bdf8" stroke-width="3" fill="none" marker-end="url(#aBlue)"/>
+  <!-- Inbound: ALB -> EC2 b -->
+  <path d="M860,319 L860,551" stroke="#38bdf8" stroke-width="3" fill="none" marker-end="url(#aBlue)"/>
+  <text x="868" y="365" font-size="11" fill="#7dd3fc">HTTP :80</text>
+  <text x="868" y="380" font-size="11" fill="#7dd3fc">source: alb-sg</text>
+
+  <!-- ALB -> Target group (dashed) -->
+  <path d="M957,286 L1041,286" stroke="#f472b6" stroke-width="2" stroke-dasharray="6 4" fill="none" marker-end="url(#aPink)"/>
+
+  <!-- Outbound: EC2 a -> NAT -->
+  <path d="M560,553 L560,411" stroke="#fb923c" stroke-width="3" fill="none" marker-end="url(#aOrange)"/>
+  <!-- Outbound: EC2 b -> NAT -->
+  <path d="M750,600 L664,600 L664,376 L629,376" stroke="#fb923c" stroke-width="3" fill="none" marker-end="url(#aOrange)"/>
+  <!-- Outbound: NAT -> IGW -->
+  <path d="M493,392 L360,392 L360,452 L298,452" stroke="#fb923c" stroke-width="3" fill="none" marker-end="url(#aOrange)"/>
+
+  <!-- Admin: EC2 -> SSM (agent connects out) -->
+  <path d="M970,610 L1041,590" stroke="#c084fc" stroke-width="2.5" stroke-dasharray="7 5" fill="none" marker-end="url(#aPurple)"/>
+  <text x="1006" y="634" text-anchor="middle" font-size="10" fill="#d8b4fe">:443 out</text>
+  <!-- IAM role attaches to instances -->
+  <path d="M1041,685 L970,685" stroke="#facc15" stroke-width="2" stroke-dasharray="3 4" fill="none"/>
+
+  <!-- Legend -->
+  <rect x="220" y="818" width="1035" height="44" rx="12" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+  <line x1="245" y1="840" x2="290" y2="840" stroke="#38bdf8" stroke-width="3"/>
+  <text x="300" y="845" font-size="13" fill="#e2e8f0">Inbound user traffic</text>
+  <line x1="470" y1="840" x2="515" y2="840" stroke="#fb923c" stroke-width="3"/>
+  <text x="525" y="845" font-size="13" fill="#e2e8f0">Outbound only (patches, packages)</text>
+  <line x1="760" y1="840" x2="805" y2="840" stroke="#c084fc" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <text x="815" y="845" font-size="13" fill="#e2e8f0">Admin access via SSM</text>
+  <line x1="990" y1="840" x2="1035" y2="840" stroke="#f472b6" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="1045" y="845" font-size="13" fill="#e2e8f0">Health checks</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozZGI4ZTU1ZS1hYzI1LTQ5NDktYjVkNC0zMTJlMDBmMDY4ZmIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDQXRW+E7vBfCv85UWvtXWYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiMGVlYjFjOC02MGJhLTQyMDItOTk0Zi0yNWFmNmNiNjEzMmVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo5U0uG7GzMaZ7B98oYX7l+wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggV+s7N0LmyTsMos7rHGsAhl30dRoLOrWhbKSTj5kXwRukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHavl3n5x9vnwjNZxrRrOSUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJinAUXON1kRuQFdjAqyHa5EU5nlcAOmJBeVpq5yc+jZZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTLJZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjNkYjhlNTVlLWFjMjUtNDk0OS1iNWQ0LTMxMmUwMGYwNjhmYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFkZWI5NTg4LWJkZGMtNGRiYi1hNTNjLWRmOGQ1ZWE0MDMxNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBX6zs3QubJOwyizuscawCGXfR1Ggs6taFspJOPmRfBG6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggytEfxr9gxwgSl7zId3OSGLdMLbIIV6hHCpno9Vge1ViiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggBvq32hh8/4FPKTnMfnNDEieASEchRRkKY6Od7nqXpYN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOCUmSebfq8MSmI3D3o9J2Q1ibSXOkp9eLGJG++yt90ZMKuaBuGw+DIoVIlPCXtUZyjtbgaU2Wk3reJyKpXZbQ8=</c2pa:manifest></metadata></svg>
